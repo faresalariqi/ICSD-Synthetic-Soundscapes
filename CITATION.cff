@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below and the ICSD dataset."
+title: "What Transfers from Synthetic Soundscapes? Infant Cry and Snoring Detection on ICSD and the Limits of Label-Free Adaptation (code and results)"
+authors:
+  - family-names: "[Author 1 family name]"
+    given-names: "[Author 1 given name]"
+  - family-names: "[Author 2 family name]"
+    given-names: "[Author 2 given name]"
+license: MIT
+date-released: "2026-12-08"
+repository-code: "[repository URL]"
+references:
+  - type: article
+    title: "ICSD: An open-source dataset for infant cry and snoring detection"
+    authors:
+      - family-names: Liu
+        given-names: Qingyu
+      - family-names: Song
+        given-names: Longfei
+      - family-names: Xu
+        given-names: Dongxing
+      - family-names: Long
+        given-names: Yanhua
+    journal: "Journal of the Audio Engineering Society"
+    year: 2026

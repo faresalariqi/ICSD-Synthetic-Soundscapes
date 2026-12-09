@@ -1,0 +1,8 @@
+Measure,oracle,synth_only
+Snoring frame recall (mean per clip),0.908,0.805
+False snoring per clip (s),1.085,1.954
+Mean p(snoring) inside labelled snoring,0.899,0.778
+Mean p(snoring) in background frames,0.189,0.319
+Clips with recall < 0.5,2.0,13.0
+Clips with >= 3 s false snoring,10.0,20.0
+Clips with mean p(cry) > 0.1 in snoring,0.0,6.0

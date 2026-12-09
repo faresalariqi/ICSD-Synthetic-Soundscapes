@@ -1,0 +1,8 @@
+Subset,Clips,Cry clips,Snoring clips,Events per clip (Infantcry),Median event s (Infantcry),Events per clip (Snoring),Median event s (Snoring)
+synth_strong_train,8000,4000,4000,1.61,1.0,1.59,1.0
+real_strong_train,643,338,305,3.43,0.84,2.83,1.15
+weak,3641,1888,1753,,,,
+"strong_val, synthetic part",999,500,499,1.67,1.0,1.64,1.0
+"strong_val, real part",82,43,39,4.05,0.64,2.95,1.18
+real_strong_test,82,43,39,3.44,1.03,2.95,1.23
+synth_strong_test,1000,500,500,1.56,1.0,1.62,1.0

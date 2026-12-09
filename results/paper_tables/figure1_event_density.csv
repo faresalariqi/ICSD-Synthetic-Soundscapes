@@ -1,0 +1,6 @@
+subset,cry %,snoring %,any event %
+Synthetic train,11.5,11.5,22.9
+Synthetic validation,12.2,11.7,23.9
+Real train,26.4,19.3,45.7
+Real validation,22.2,19.2,41.4
+Real test,28.6,20.1,48.7

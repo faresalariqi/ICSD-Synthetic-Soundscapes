@@ -1,0 +1,17 @@
+# Notebooks 01-04 ran on Google Colab's default image plus `pip install dasheng`.
+# Minimum versions below are those the code requires; the right-hand comment gives the versions
+# notebook 05 was last tested with. Notebook 05 records the exact versions it ran with.
+numpy>=1.26          # tested 2.5.3
+pandas>=2.0          # tested 3.0.5
+scipy>=1.11          # tested 1.18.1
+scikit-learn>=1.3    # tested 1.9.1
+matplotlib>=3.7      # tested 3.11.2
+soundfile>=0.12      # tested 0.14.0
+librosa>=0.10        # tested 1.0.1
+torch>=2.1           # tested 2.15.0
+torchaudio>=2.1      # tested 2.11.1
+transformers>=4.40   # tested 5.25.0 (4.x and 5.x both supported)
+dasheng>=0.0.9       # tested 0.0.9
+joblib>=1.3
+tqdm>=4.66
+jupyter

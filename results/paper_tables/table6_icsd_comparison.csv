@@ -1,0 +1,5 @@
+Training data,ICSD CRNN+BEATs Inter-F1,Ours Inter-F1 [95% CI],ICSD Seg-F1,Ours Seg-F1
+Synthetic only,0.746,"0.738 [0.659, 0.801]",0.841,0.829
+Real only,0.81,"0.812 [0.732, 0.870]",0.852,0.846
+Synthetic + real,0.812,"0.826 [0.752, 0.883]",0.864,0.853
+All strong + weak,0.843,"0.854 [0.791, 0.903]",0.882,0.876

@@ -1,0 +1,10 @@
+Variant,Family,"Inter-F1 macro [95% CI], 164 clips",Inter-F1 cry,Inter-F1 snoring,"Inter-F1 macro, official test (82)"
+Synthetic only (teacher),reference,"0.701 [0.644, 0.748]",0.743,0.66,0.723
+dnorm,"normalisation, all real frames","0.678 [0.623, 0.726]",0.705,0.652,0.73
+bgnorm,"normalisation, background frames","0.700 [0.644, 0.749]",0.749,0.651,0.752
+"uda_pl, round 2",dnorm + pseudo-labels,"0.692 [0.635, 0.743]",0.737,0.647,0.749
+"plg, round 1",pseudo-labels,"0.711 [0.653, 0.759]",0.744,0.678,0.742
+"plg, round 2",pseudo-labels,"0.698 [0.638, 0.746]",0.736,0.66,0.726
+emadj,"EM prior correction, no training","0.677 [0.616, 0.728]",0.719,0.635,0.702
+"plem, round 2",EM-corrected pseudo-labels,"0.672 [0.606, 0.724]",0.725,0.618,0.709
+"bgnorm_plem, round 2",both,"0.676 [0.614, 0.726]",0.703,0.649,0.732

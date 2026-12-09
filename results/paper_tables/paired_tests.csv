@@ -1,0 +1,43 @@
+family,comparison,metric,diff,ci_lo,ci_hi,p,p_holm
+A. does the old adaptation hurt?,synth_only_dnorm  vs  synth_only,interF1_macro,-0.0195,-0.0616,0.0222,0.368,1.0
+A. does the old adaptation hurt?,uda_pl_r2  vs  synth_only,interF1_macro,-0.0056,-0.045,0.033,0.754,1.0
+A. does the old adaptation hurt?,synth_only_teacher  vs  synth_only,interF1_macro,0.0038,-0.0055,0.0142,0.421,1.0
+A. does the old adaptation hurt?,synth_only_dnorm  vs  synth_only,interF1_Infantcry,-0.039,-0.0991,0.0209,0.186,0.558
+A. does the old adaptation hurt?,uda_pl_r2  vs  synth_only,interF1_Infantcry,-0.0065,-0.0551,0.0427,0.798,1.0
+A. does the old adaptation hurt?,synth_only_teacher  vs  synth_only,interF1_Infantcry,-0.0002,-0.0091,0.0082,0.998,1.0
+A. does the old adaptation hurt?,synth_only_dnorm  vs  synth_only,interF1_Snoring,0.0,-0.0612,0.0588,0.959,1.0
+A. does the old adaptation hurt?,uda_pl_r2  vs  synth_only,interF1_Snoring,-0.0048,-0.0634,0.0522,0.85,1.0
+A. does the old adaptation hurt?,synth_only_teacher  vs  synth_only,interF1_Snoring,0.0078,-0.0086,0.0265,0.371,1.0
+B. new label-free fixes vs synthetic-only teacher,synth_only_emadj  vs  synth_only_teacher,interF1_macro,-0.0243,-0.043,-0.0082,0.002,0.01
+B. new label-free fixes vs synthetic-only teacher,plg_r2  vs  synth_only_teacher,interF1_macro,-0.0037,-0.0221,0.0124,0.679,1.0
+B. new label-free fixes vs synthetic-only teacher,plem_r2  vs  synth_only_teacher,interF1_macro,-0.03,-0.0546,-0.0072,0.013,0.052
+B. new label-free fixes vs synthetic-only teacher,bgnorm_synth_only  vs  synth_only_teacher,interF1_macro,-0.0011,-0.0258,0.0244,0.9,1.0
+B. new label-free fixes vs synthetic-only teacher,bgnorm_plem_r2  vs  synth_only_teacher,interF1_macro,-0.0254,-0.0536,-0.0019,0.039,0.117
+B. new label-free fixes vs synthetic-only teacher,synth_only_emadj  vs  synth_only_teacher,interF1_Infantcry,-0.0241,-0.0489,-0.0056,0.007,0.028
+B. new label-free fixes vs synthetic-only teacher,plg_r2  vs  synth_only_teacher,interF1_Infantcry,-0.0078,-0.0287,0.0092,0.422,0.844
+B. new label-free fixes vs synthetic-only teacher,plem_r2  vs  synth_only_teacher,interF1_Infantcry,-0.0186,-0.0492,0.0054,0.158,0.474
+B. new label-free fixes vs synthetic-only teacher,bgnorm_synth_only  vs  synth_only_teacher,interF1_Infantcry,0.0059,-0.0253,0.0402,0.743,0.844
+B. new label-free fixes vs synthetic-only teacher,bgnorm_plem_r2  vs  synth_only_teacher,interF1_Infantcry,-0.0405,-0.0787,-0.0109,0.001,0.005
+B. new label-free fixes vs synthetic-only teacher,synth_only_emadj  vs  synth_only_teacher,interF1_Snoring,-0.0245,-0.0529,0.0007,0.06,0.24
+B. new label-free fixes vs synthetic-only teacher,plg_r2  vs  synth_only_teacher,interF1_Snoring,0.0003,-0.028,0.029,0.965,1.0
+B. new label-free fixes vs synthetic-only teacher,plem_r2  vs  synth_only_teacher,interF1_Snoring,-0.0413,-0.081,-0.0048,0.032,0.16
+B. new label-free fixes vs synthetic-only teacher,bgnorm_synth_only  vs  synth_only_teacher,interF1_Snoring,-0.0082,-0.048,0.0281,0.652,1.0
+B. new label-free fixes vs synthetic-only teacher,bgnorm_plem_r2  vs  synth_only_teacher,interF1_Snoring,-0.0103,-0.0493,0.0239,0.568,1.0
+C. value of real labels,fs25_synth_real  vs  synth_only,interF1_macro,0.0705,0.0428,0.1002,0.0,0.0
+C. value of real labels,fs100_synth_real  vs  synth_only,interF1_macro,0.0943,0.0638,0.125,0.0,0.0
+C. value of real labels,fs100_synth_real  vs  real_only,interF1_macro,0.0,-0.0299,0.0323,0.968,0.968
+C. value of real labels,oracle  vs  real_only,interF1_macro,0.0435,0.0199,0.0696,0.001,0.003
+C. value of real labels,oracle  vs  fs643_synth_real,interF1_macro,0.0325,0.0124,0.054,0.0,0.0
+C. value of real labels,synth_only  vs  clap_zeroshot,interF1_macro,0.0756,0.0145,0.1438,0.023,0.046
+C. value of real labels,fs25_synth_real  vs  synth_only,interF1_Infantcry,0.0085,-0.0263,0.0475,0.658,1.0
+C. value of real labels,fs100_synth_real  vs  synth_only,interF1_Infantcry,0.0381,-0.0021,0.0787,0.061,0.305
+C. value of real labels,fs100_synth_real  vs  real_only,interF1_Infantcry,-0.0065,-0.0497,0.038,0.737,1.0
+C. value of real labels,oracle  vs  real_only,interF1_Infantcry,0.0261,-0.006,0.0595,0.102,0.408
+C. value of real labels,oracle  vs  fs643_synth_real,interF1_Infantcry,0.0267,0.0038,0.0511,0.022,0.132
+C. value of real labels,synth_only  vs  clap_zeroshot,interF1_Infantcry,0.0248,-0.0318,0.0853,0.394,1.0
+C. value of real labels,fs25_synth_real  vs  synth_only,interF1_Snoring,0.1325,0.0903,0.1795,0.0,0.0
+C. value of real labels,fs100_synth_real  vs  synth_only,interF1_Snoring,0.1505,0.105,0.2013,0.0,0.0
+C. value of real labels,fs100_synth_real  vs  real_only,interF1_Snoring,0.0066,-0.0328,0.0473,0.748,0.748
+C. value of real labels,oracle  vs  real_only,interF1_Snoring,0.061,0.0269,0.0965,0.0,0.0
+C. value of real labels,oracle  vs  fs643_synth_real,interF1_Snoring,0.0383,0.0084,0.0697,0.009,0.027
+C. value of real labels,synth_only  vs  clap_zeroshot,interF1_Snoring,0.1265,0.0178,0.245,0.025,0.05

@@ -1,0 +1,4 @@
+Domain,Cry clips < 9.95 s %,Snoring clips < 9.95 s %,AUC length -> cry,Clips < 8 s
+Real (strong),21.0,4.7,0.59,7
+Weak,24.8,1.7,0.61,40
+Synthetic,0.0,0.0,0.5,0

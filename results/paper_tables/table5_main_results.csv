@@ -1,0 +1,9 @@
+System,Real labels,Inter-F1 macro [95% CI],Inter-F1 cry,Inter-F1 snoring,Seg-F1 macro,Cry clip recall,Cry false alarms on snoring clips %,"Inter-F1 macro, synthetic test"
+CLAP zero-shot,0,"0.622 [0.549, 0.687]",0.719,0.525,0.772,0.953,16.7,0.618
+Synthetic only,0,"0.698 [0.642, 0.744]",0.744,0.652,0.777,0.988,11.1,0.964
+"Best label-free adaptation (plg, round 1)",0,"0.711 [0.653, 0.759]",0.744,0.678,0.776,0.973,10.3,0.965
+Synthetic + 25 real,25,"0.768 [0.721, 0.808]",0.752,0.784,0.808,0.965,4.7,0.962
+Synthetic + 100 real,100,"0.792 [0.750, 0.829]",0.782,0.802,0.822,0.953,6.4,0.959
+Synthetic + all real,643,"0.803 [0.755, 0.843]",0.788,0.818,0.831,0.946,3.0,0.957
+Real only,643,"0.792 [0.743, 0.833]",0.788,0.796,0.825,0.934,3.8,0.677
+All labels (+ weak),"643 + 3,641 weak","0.835 [0.791, 0.872]",0.814,0.857,0.853,0.973,0.0,0.956
